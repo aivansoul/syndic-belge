@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aivansoul.github.io/syndic-belge/sitemap.xml
